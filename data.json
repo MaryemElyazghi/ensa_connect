@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Alice Étudiante",
+    "email": "alice.etudiante@ensa.dev",
+    "password": "$2a$10$U5fjlw42bnEP30CP.yOWtuGR69Pyzn/hg44XM2etgfx5pXhxjKr9.",
+    "role": "student",
+    "program": "Génie Informatique",
+    "level": "3ème année",
+    "difficultSubjects": ["Algorithmique avancée", "Compilation"],
+    "avatarUrl": "https://placehold.co/100x100.png?text=A",
+    "createdAt": "2023-01-10T10:00:00.000Z",
+    "updatedAt": "2023-01-10T10:00:00.000Z"
+  },
+  {
+    "name": "Karim Apprenant",
+    "email": "karim.apprenant@ensa.dev",
+    "password": "$2a$10$p1LD3TYsaCzY4XOqV2IoYeMC4tGq0EKxn.Q8Y/DEaBHFiGJx54tcq",
+    "role": "student",
+    "program": "Génie Industriel",
+    "level": "1ère année",
+    "difficultSubjects": ["Mathématiques de base", "Physique mécanique"],
+    "avatarUrl": "https://placehold.co/100x100.png?text=K",
+    "createdAt": "2023-02-15T11:00:00.000Z",
+    "updatedAt": "2023-02-15T11:00:00.000Z"
+  },
+  {
+    "name": "Professeur Bob",
+    "email": "prof.bob@ensa.dev",
+    "password": "$2a$10$ezPRroUGGkx9NSy.SrdRye7rka5uLIe0bovRErubdIsQf3JkzNtFC",
+    "role": "tutor",
+    "teachableSubjects": ["Algorithmique", "Structures de Données", "Java"],
+    "experience": "Professeur à l'ENSA depuis 5 ans, spécialisé en algorithmique et développement logiciel. Auteur de plusieurs publications.",
+    "availability": "Lundis 14h-16h, Mercredis 10h-12h",
+    "bio": "Passionné par la transmission du savoir, j'aide les étudiants à surmonter leurs difficultés en informatique avec une approche pédagogique et personnalisée.",
+    "avatarUrl": "https://placehold.co/100x100.png?text=B",
+    "createdAt": "2022-11-01T09:00:00.000Z",
+    "updatedAt": "2022-11-01T09:00:00.000Z"
+  },
+  {
+    "name": "Dr. Sarah Experte",
+    "email": "sarah.experte@ensa.dev",
+    "password": "$2a$10$Xuc7TyHdnc1VF.Gl1ugZ4Osu5nhTrt9h/P9wejtBGLLnS1n0LfBKC",
+    "role": "tutor",
+    "teachableSubjects": ["Bases de Données SQL", "NoSQL", "Python pour Data Science"],
+    "experience": "Ingénieure de données avec 8 ans d'expérience. Ancienne élève de l'ENSA, passionnée par le tutorat.",
+    "availability": "Mardis et Jeudis après 18h, Samedis matin",
+    "bio": "Je propose des sessions interactives pour maîtriser les concepts clés des bases de données et de l'analyse de données.",
+    "avatarUrl": "https://placehold.co/100x100.png?text=S",
+    "createdAt": "2023-03-01T14:00:00.000Z",
+    "updatedAt": "2023-03-01T14:00:00.000Z"
+  }
+]
